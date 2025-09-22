@@ -1,0 +1,11 @@
+{
+  "name": "qr-generator",
+  "version": "1.0.0",
+  "description": "A simple Python CLI app that generates a QR code PNG from a URL.",
+  "entrypoint": "qr_generator.py",
+  "author": "Safal Poudel",
+  "dependencies": [
+    "qrcode[pil]",
+    "Pillow"
+  ]
+}
